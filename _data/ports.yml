@@ -86,12 +86,12 @@
 - name: Bugaboo
   author: Shaun Lindsley (fizgog)
   from: Amstrad CPC
-  target: Model B + 16K sideways RAM; VideoNuLA optional
-  ssd: https://stardot.org.uk/forums/download/file.php?id=122538
-  thread: https://stardot.org.uk/forums/viewtopic.php?t=33748
+  target: Model B, B+ or Master; VideoNuLA for the Enhanced version's colours
+  ssd: https://stardot.org.uk/forums/download/file.php?id=122607
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33822
   thumb: /content/ports/bugaboo.png
-  added: 2026-10-20
-  notes: Bugaboo the flea (Roland in the Caves on the CPC), from a Z80 disassembly made and annotated with AI. The disc is Draft 5; the finished version and a MODE 5 one without sideways RAM aren't posted yet.
+  added: 2026-10-29
+  notes: Bugaboo the flea (Roland in the Caves on the CPC), from a Z80 disassembly made and annotated with AI. Finished. One disc holds both versions, picked from the menu - Standard in MODE 5 with four colours, Enhanced in MODE 2 with NuLA colours and a title tune.
 
 - name: Tower of Rubble
   author: mikeh_nz
