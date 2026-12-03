@@ -28,6 +28,92 @@
 # attachments don't allow it, so those get a download link only, unless
 # `emulate:` is given.
 
+- name: Iridis Alpha
+  author: Jools the Obscure (joolstheobscure)
+  from: Commodore 64
+  status: WIP
+  target: Master 128
+  ssd: https://stardot.org.uk/forums/download/file.php?id=123680
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34078
+  thumb: /content/ports/iridis-alpha.png
+  added: 2026-12-03
+  notes: Jeff Minter's two-planet shooter, ported by Claude from the disassembled C64 source. Playable from title to game over, all five worlds; easy mode only so far. A double-sided disc (.dsd).
+
+- name: Planetoid Horizons
+  author: Robert Smallshire (robert_smallshire)
+  from: BBC Micro
+  kind: original
+  status: Unreleased
+  target: BBC Master + ARM Evaluation System + Music 500/5000
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34045
+  thumb: /content/ports/planetoid-horizons.png
+  added: 2026-11-28
+  notes: Acornsoft's Planetoid imagined in 3D. The ARM1 does the 3D maths and gameplay; the 65C02 draws the lines and sprites and plays the music. Video preview only for now; a release is being prepared.
+
+- name: Arcadians Enhanced
+  author: Shaun Lindsley (fizgog)
+  from: BBC Micro
+  kind: remaster
+  target: Model B
+  ssd: https://stardot.org.uk/forums/download/file.php?id=123371
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34003
+  thumb: /content/ports/arcadians-enhanced.png
+  added: 2026-11-23
+  notes: Acornsoft's Arcadians, disassembled with Claude and rebuilt in BeebAsm. F1 switches between MODE 1 and MODE 5, and left and right are now Z and X.
+
+- name: River Raid
+  author: Shaun Lindsley (fizgog)
+  from: Atari 2600
+  status: RC1
+  target: Model B; VideoNuLA optional
+  ssd: https://stardot.org.uk/forums/download/file.php?id=123541
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33950
+  thumb: /content/ports/river-raid.png
+  added: 2026-11-16
+  notes: Carol Shaw's river shooter, adapted from a disassembly of the original. One or two players, keyboard or joystick. The splash screen was generated with Grok.
+
+- name: Q*Bert
+  author: Shaun Lindsley (fizgog)
+  from: Arcade
+  status: Beta 7
+  target: Model B + 16K sideways RAM; VideoNuLA optional
+  ssd: https://stardot.org.uk/forums/download/file.php?id=123135
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33884
+  thumb: /content/ports/qbert.png
+  added: 2026-11-09
+  notes: The pyramid hopper, with Coily and the red and green balls. Enemy logic was taken from an Amstrad conversion and checked against MAME; AI was used to disassemble the arcade ROMs.
+
+- name: Bugaboo
+  author: Shaun Lindsley (fizgog)
+  from: Amstrad CPC
+  target: Model B + 16K sideways RAM; VideoNuLA optional
+  ssd: https://stardot.org.uk/forums/download/file.php?id=122538
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33748
+  thumb: /content/ports/bugaboo.png
+  added: 2026-10-20
+  notes: Bugaboo the flea (Roland in the Caves on the CPC), from a Z80 disassembly made and annotated with AI. The disc is Draft 5; the finished version and a MODE 5 one without sideways RAM aren't posted yet.
+
+- name: Tower of Rubble
+  author: mikeh_nz
+  from: Atari 2600
+  target: Model B
+  ssd: https://stardot.org.uk/forums/download/file.php?id=121628
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33612
+  thumb: /content/ports/tower-of-rubble.png
+  added: 2026-09-17
+  notes: Flatgub's CGA Jam game, from Dionoid's Atari 2600 version. Its 6502 game logic runs as it is, with a new MODE 5 display, sound and input. AI annotated the disassembled ROM.
+
+- name: Kangaroo
+  author: PhilHP
+  from: Arcade
+  status: WIP
+  target: Master 128
+  ssd: https://stardot.org.uk/forums/download/file.php?id=121236
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=33600
+  thumb: /content/ports/kangaroo.png
+  added: 2026-09-15
+  notes: The arcade platformer, built by ChatGPT from the author's own sprites and level graphics. All four scenes playable at 25fps.
+
 - name: Solid Elite (Electron)
   author: Eben Upton
   from: BBC Micro
