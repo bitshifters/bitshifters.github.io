@@ -16,8 +16,10 @@
 #   play:    false for no Play link (a disc jsbeeb can't run, e.g. Electron)
 #   source:  repository URL
 #   thread:  Stardot (or other) thread URL
+#   web:     its own web page elsewhere (e.g. itch.io), for a game with no
+#            thread or where the disc can only be downloaded from that page
 #   page:    page about it (our prod page); the name links here, else to
-#            the thread, else to the source
+#            the thread, else to the web page, else to the source
 #   thumb:   thumbnail image path or URL, ideally 4:3 (ours are 320x240 jsbeeb
 #            captures in /content/ports/)
 #   added:   date first released, YYYY-MM-DD
@@ -27,6 +29,38 @@
 # /content/ files, *.github.io and raw.githubusercontent.com. Stardot
 # attachments don't allow it, so those get a download link only, unless
 # `emulate:` is given.
+
+- name: Kestrelkeep
+  author: Eben Upton
+  from: BBC Micro
+  kind: original
+  target: Master 128
+  ssd: https://raw.githubusercontent.com/ebenupton/kestrelkeep/main/kestrelkeep.ssd
+  source: https://github.com/ebenupton/kestrelkeep
+  thumb: https://raw.githubusercontent.com/ebenupton/kestrelkeep/main/screenshots/stage1.png
+  added: 2026-12-04
+  notes: A bullet-hell score-attack vector shooter, posted as a demo of a one-shot AI game - Claude Code wrote all of it from a single prompt in under five hours, with no human edits or play-testing. Slows down in busy scenes.
+
+- name: Doom 8-bit
+  author: Steve McCrea (Kweepa)
+  from: PC
+  target: Master 128
+  web: https://kweepa.itch.io/doom6502
+  thumb: /content/ports/doom-8bit.png
+  added: 2026-12-02
+  notes: Shareware Doom in wireframe, with stick-figure enemies, built on the author's Quake port and running at around 6-12 frames a second. Also out for the Atari 8-bit and Game Boy Color. The disc is a download from the itch.io page.
+
+- name: Tetrapod
+  author: murkle
+  from: BBC Micro
+  kind: remaster
+  target: Model B
+  ssd: https://github.com/murkle/AcornsoftTetrapod/releases/download/v1/AcornsoftTetrapod.ssd
+  source: https://github.com/murkle/AcornsoftTetrapod
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34079
+  thumb: /content/ports/tetrapod.png
+  added: 2026-12-03
+  notes: Acornsoft's Tetrapod (aka Star Swarm), disassembled with Google Antigravity and bug-fixed - including the memory corruption that glitched the later levels - with faster, less flickery sprite drawing. The author would like more testing.
 
 - name: Iridis Alpha
   author: Jools the Obscure (joolstheobscure)

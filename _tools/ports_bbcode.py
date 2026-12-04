@@ -2,7 +2,7 @@
 
 Run from the repository root:  python _tools/ports_bbcode.py
 Newest first, matching https://bitshifters.github.io/ports.html.
-Each name links to its Stardot thread, else its page, else its source.
+Each name links to its Stardot thread, else its page, else its web page, else its source.
 """
 import sys
 import yaml
@@ -23,7 +23,7 @@ out = [
     "[list]",
 ]
 for p in ports:
-    link = p.get("thread") or p.get("page") or p.get("source")
+    link = p.get("thread") or p.get("page") or p.get("web") or p.get("source")
     if link and link.startswith("/"):
         link = "https://bitshifters.github.io" + link
     name = f"[url={link}]{p['name']}[/url]" if link else p["name"]
