@@ -77,12 +77,14 @@
   author: Robert Smallshire (robert_smallshire)
   from: BBC Micro
   kind: original
-  status: Unreleased
-  target: BBC Master + ARM Evaluation System + Music 500/5000
+  target: Master 128 + ARM Evaluation System; Music 5000 optional
+  ssd: https://github.com/rob-smallshire/planetoid-horizons/releases/download/v2026.2/planetoid-horizons-v2026.2.adl
+  play: false
+  source: https://github.com/rob-smallshire/planetoid-horizons
   thread: https://stardot.org.uk/forums/viewtopic.php?t=34045
   thumb: /content/ports/planetoid-horizons.png
-  added: 2026-11-28
-  notes: Acornsoft's Planetoid imagined in 3D. The ARM1 does the 3D maths and gameplay; the 65C02 draws the lines and sprites and plays the music. Video preview only for now; a release is being prepared.
+  added: 2026-12-05
+  notes: Acornsoft's Planetoid imagined in 3D on a small spherical world. The ARM1 does the 3D maths and gameplay; the 65C02 draws the lines and sprites and plays the music. Release 2026.2 is an ADFS disc (.adl), plus a preset for the Beebium emulator, which can run the ARM coprocessor.
 
 - name: Arcadians Enhanced
   author: Shaun Lindsley (fizgog)
