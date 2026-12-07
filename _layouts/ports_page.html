@@ -46,7 +46,7 @@
                         <td data-label="Needs">{{ p.target }}</td>
                         <td class="ports-links" data-label="Links">
                             {% if play %}<a target="_blank" href="{{ play }}"><i class="fa fa-play-circle"></i> Play</a>{% endif %}
-                            {% if ssd %}<a href="{{ ssd }}"><i class="fa fa-download"></i> SSD</a>{% endif %}
+                            {% if ssd %}{% assign disc_ext = ssd | split: "?" | first | split: "." | last | downcase %}{% if disc_ext == "ssd" or disc_ext == "dsd" or disc_ext == "adl" or disc_ext == "adf" or disc_ext == "adm" or disc_ext == "uef" %}{% assign disc_label = disc_ext | upcase %}{% else %}{% assign disc_label = "Disc" %}{% endif %}<a href="{{ ssd }}"><i class="fa fa-download"></i> {{ disc_label }}</a>{% endif %}
                             {% if p.source %}<a target="_blank" href="{{ p.source }}"><i class="fa fa-github"></i> Source</a>{% endif %}
                             {% if p.web %}<a target="_blank" href="{{ p.web }}"><i class="fa fa-globe"></i> {% if p.web contains "itch.io" %}itch.io{% else %}Web{% endif %}</a>{% endif %}
                             {% if p.thread %}<a target="_blank" href="{{ p.thread }}"><i class="fa fa-comments"></i> Thread</a>{% endif %}
