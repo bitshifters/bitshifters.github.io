@@ -33,6 +33,17 @@
 # attachments don't allow it, so those get a download link only, unless
 # `emulate:` is given.
 
+- name: Inertia Overdrive
+  author: Rich Talbot-Watkins
+  from: Archimedes
+  target: Model B + sideways RAM
+  ssd: https://waitingforvsync.github.io/beeb/inertia.ssd
+  model: B-DFS1.2
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34134
+  thumb: /content/ports/inertia-overdrive.png
+  added: 2026-12-11
+  notes: D. Postlethwaite's Inertia, steering a spinning top round a scrolling isometric playfield, made with Claude's help. Scrolls in MODE 1 without the Archimedes version's pause, and adds shadows cast by bridges and the top. Make good use of the brake (SPACE).
+
 - name: Kestrelkeep
   author: Eben Upton
   from: BBC Micro
