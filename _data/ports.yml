@@ -33,6 +33,17 @@
 # attachments don't allow it, so those get a download link only, unless
 # `emulate:` is given.
 
+- name: Jewels of Darkness
+  author: Ken Lowe (KenLowe)
+  from: Amiga
+  target: Model B + sideways RAM or shadow RAM (text only; both for pictures), B+, or Master
+  ssd: https://stardot.org.uk/forums/download/file.php?id=124016
+  format: ZIP
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34143
+  thumb: /content/ports/jewels-of-darkness.png
+  added: 2026-12-13
+  notes: Level 9's trilogy - Colossal Adventure, Adventure Quest and Dungeon Adventure - never released for the BBC. The Amiga game code and pictures run on Level 9's own BBC engine from Lancelot; Claude did most of the reverse engineering and coding. The zip has DFS and ADFS discs. You'll need the Darkness Rising novella for the copy protection.
+
 - name: Inertia Overdrive
   author: Rich Talbot-Watkins
   from: Archimedes
@@ -116,14 +127,13 @@
 - name: River Raid
   author: Shaun Lindsley (fizgog)
   from: Atari 2600
-  status: RC1
-  target: Model B; VideoNuLA optional
-  ssd: https://stardot.org.uk/forums/download/file.php?id=123541
+  target: Model B, B+ or Master (no sideways RAM); VideoNuLA optional
+  ssd: https://stardot.org.uk/forums/download/file.php?id=123967
   format: SSD
-  thread: https://stardot.org.uk/forums/viewtopic.php?t=33950
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34138
   thumb: /content/ports/river-raid.png
-  added: 2026-11-16
-  notes: Carol Shaw's river shooter, adapted from a disassembly of the original. One or two players, keyboard or joystick. The splash screen was generated with Grok.
+  added: 2026-12-12
+  notes: Carol Shaw's river shooter, adapted from a disassembly of the original. Finished. One or two players, keyboard or joystick, and NuLA gives the original's colours. The splash screen was generated with Grok; the title music was made in the author's own tune editor, built by Claude.
 
 - name: Q*Bert
   author: Shaun Lindsley (fizgog)
@@ -309,14 +319,14 @@
   author: rowett
   from: BBC Micro
   kind: original
-  target: Model B, B+ or Master 128; 16K sideways RAM adds levels and music, 64K adds bosses
-  ssd: https://stardot.org.uk/forums/download/file.php?id=123808
+  target: Model B, B+ or Master 128; 16K sideways RAM adds levels and music, 64K adds bosses; Music 500/5000 optional
+  ssd: https://stardot.org.uk/forums/download/file.php?id=124024
   format: SSD
-  emulate: https://bbc.xania.org/?hasVideoNula&autoboot&disc1=https://lazyslug.com/beeblife/flipside.ssd
+  emulate: https://bbc.xania.org/?hasVideoNula&hasMusic5000&autoboot&disc1=https://lazyslug.com/beeblife/flipside.ssd
   thread: https://stardot.org.uk/forums/viewtopic.php?t=34110
   thumb: /content/ports/flipside.png
   added: 2026-12-06
-  notes: A new shoot-'em-up where turrets can only be hit from the front, so you flip to get them. Released as version 1.B, with much improved end-of-level bosses in the 64K sideways RAM version.
+  notes: A new shoot-'em-up where turrets can only be hit from the front, so you flip to get them. Version 1.C adds 8-channel stereo music on a Music 500/5000 (needs sideways RAM and the AMPLE ROM); the 64K sideways RAM version has the best end-of-level bosses.
 
 - name: Cauldron II
   author: Matt Godbolt
