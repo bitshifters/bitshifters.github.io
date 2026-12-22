@@ -33,6 +33,96 @@
 # attachments don't allow it, so those get a download link only, unless
 # `emulate:` is given.
 
+- name: Torment
+  author: Rich Talbot-Watkins
+  from: BBC Micro
+  kind: original
+  status: WIP
+  target: Master 128
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34206
+  thumb: /content/ports/torment.png
+  added: 2026-12-21
+  notes: An open-world 3D shooter in the spirit of Apocalypse on the Archimedes, built with LLM help. Dithered MODE 1 at a steady 12.5 frames a second, using the Master's shadow RAM and 65C02. Screenshots only so far; playable demos to follow.
+
+- name: Treasure Island Dizzy
+  author: fizgog
+  from: ZX Spectrum
+  target: Model B + 16K sideways RAM, or Master
+  ssd: https://stardot.org.uk/forums/download/file.php?id=124233
+  format: SSD
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34188
+  thumb: /content/ports/treasure-island-dizzy.png
+  added: 2026-12-20
+  notes: The second Dizzy game, built on the author's Dizzy conversion. The original was disassembled and annotated with Claude; Copilot helped with the sound and music. Version 1.1, with joystick support.
+
+- name: Cambridge Chess
+  author: Robert Smallshire (robert_smallshire)
+  target: BBC Micro + 32016 Second Processor (1 MB) running Panos
+  ssd: https://github.com/rob-smallshire/cambridge-chess/releases/download/v2026.3/cambridge-chess-2026_3.ssd
+  play: false
+  source: https://github.com/rob-smallshire/cambridge-chess
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34196
+  thumb: https://raw.githubusercontent.com/rob-smallshire/cambridge-chess/master/docs/images/title.png
+  added: 2026-12-20
+  notes: John Stanback's 1987 chess program, the ancestor of GNU Chess, with added graphics, running under Panos. Compiled with Acorn's own 32000 C compiler in a Beebium emulator, which can also run it.
+
+- name: Altered Beast
+  author: Rad Restoration
+  from: Commodore 64
+  status: v0.9.0 beta
+  target: Master 128 (shadow RAM and sideways RAM)
+  ssd: https://github.com/radrestoration/AlteredBeast/releases/download/v0.9.0/AlteredBeast-BBC-v0.9.0.zip
+  source: https://github.com/radrestoration/AlteredBeast
+  web: https://radrestoration.com/AlteredBeast/
+  thumb: https://raw.githubusercontent.com/radrestoration/AlteredBeast/main/screenshots/boss.png
+  added: 2026-12-20
+  notes: Sega's arcade brawler, from Michael J Archer's 1989 C64 source. Playable, but the graphics need work. Keyboard only.
+
+- name: Dizzy
+  author: fizgog
+  from: ZX Spectrum
+  target: Model B + 16K sideways RAM, or Master
+  ssd: https://stardot.org.uk/forums/download/file.php?id=124231
+  format: SSD
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34179
+  thumb: /content/ports/dizzy.png
+  added: 2026-12-19
+  notes: The Oliver Twins' first Dizzy, from the Spectrum version in a custom 12K MODE 1, with a masked player sprite and the 128K music. The original was disassembled and annotated with Claude; Copilot helped convert the AY music. Version 1.1, with joystick support.
+
+- name: Hungry Horace
+  author: Zuffle
+  from: Commodore 64
+  target: Model B
+  ssd: https://stardot.org.uk/forums/download/file.php?id=124080
+  format: SSD
+  thread: https://stardot.org.uk/forums/viewtopic.php?t=34164
+  thumb: /content/ports/hungry-horace.png
+  added: 2026-12-17
+  notes: Horace's first outing, eating his way round the park maze while dodging the guards. Keyboard or joystick.
+
+- name: Glider 4.0
+  author: Rad Restoration
+  from: Macintosh
+  target: Master 128 (shadow RAM and sideways RAM)
+  ssd: https://github.com/radrestoration/glider-4.0/releases/download/v1.0.0/glider-bbc-v1.0.0.zip
+  source: https://github.com/radrestoration/glider-4.0
+  web: https://radrestoration.com/glider-4.0/
+  thumb: https://raw.githubusercontent.com/radrestoration/glider-4.0/main/screenshots/bbc-title.png
+  added: 2026-11-29
+  notes: John Calhoun's 1991 Macintosh game of steering a paper glider through a house on the air from the heating vents, from its published source. Playable but not yet complete. Also out for the C64.
+
+- name: Attack of the PETSCII Robots
+  author: Rad Restoration
+  from: Commodore 64
+  status: Beta
+  target: Master 128 (shadow RAM and sideways RAM banks 4-5)
+  ssd: https://github.com/radrestoration/petscii-robots-bbc/releases/download/v1.0.0/petscii-robots-bbc-v1.0.0.zip
+  source: https://github.com/radrestoration/petscii-robots-bbc
+  web: https://radrestoration.com/petscii-robots-bbc/
+  thumb: https://raw.githubusercontent.com/radrestoration/petscii-robots-bbc/main/screenshots/title.png
+  added: 2026-11-12
+  notes: David Murray's top-down robot-hunting adventure, in shadow MODE 1 with 14 levels on the disc. Ported with Claude Code.
+
 - name: Jewels of Darkness
   author: Ken Lowe (KenLowe)
   from: Amiga
@@ -46,7 +136,7 @@
 
 - name: Inertia Overdrive
   author: Rich Talbot-Watkins
-  from: Archimedes
+  from: Acorn Archimedes
   target: Model B + sideways RAM
   ssd: https://waitingforvsync.github.io/beeb/inertia.ssd
   model: B-DFS1.2
@@ -195,14 +285,16 @@
   notes: Solid Elite on the Electron, ported from the Model B version. Also runs from an ElkSD128.
 
 - name: The Bard's Tale
-  author: MrChocky
+  author: MrChocky (Rad Restoration)
   from: ZX Spectrum and C64
-  status: Unreleased
-  target: BBC Master
+  status: Source only
+  target: Master 128 (shadow RAM and sideways RAM banks 4-7)
+  source: https://github.com/radrestoration/bards-tale
+  web: https://radrestoration.com/bards-tale/
   thread: https://stardot.org.uk/forums/viewtopic.php?t=33916
   thumb: /content/ports/bards-tale.png
   added: 2026-11-21
-  notes: Interplay's dungeon crawler, from the Spectrum disassembly with the C64 version's graphics and logic. Screenshots only for now; no release is planned while it's an EA property.
+  notes: Interplay's dungeon crawler, from the Spectrum version's rules and data with the C64 version's graphics and music, ported with Claude. Release 1.0.0 is source only - you build the disc yourself - as it's still an EA property.
 
 - name: Bubble Bobble
   author: Peter Gillett (petergillett)
